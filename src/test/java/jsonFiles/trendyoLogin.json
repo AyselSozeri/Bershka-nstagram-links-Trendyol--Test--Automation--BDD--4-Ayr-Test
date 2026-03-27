@@ -1,0 +1,107 @@
+{
+  "testData": [
+    {
+      "key": "TümünüKabulEt",
+      "webType": "xpath",
+      "webValue": "//button[@id='onetrust-accept-btn-handler']"
+    },
+
+    {
+      "key": "loginHeaderButton",
+      "webType": "xpath",
+      "webValue": "//div[@class='link account-user']"
+    },
+    {
+      "key": "emailInput",
+      "webType": "xpath",
+      "webValue": "//input[@id='login-email']"
+    },
+    {
+      "key": "passwordInput",
+      "webType": "xpath",
+      "webValue": "//input[@id='login-password-input']"
+    },
+    {
+      "key": "loginSubmitButton",
+      "webType": "xpath",
+      "webValue": "//button[@class='q-primary q-fluid q-button-medium q-button submit']"
+    },
+    {
+      "key": "accountIcon",
+      "webType": "xpath",
+      "webValue": "//p[@class='link-text' and contains(text(),'Hesabım')]"
+    },
+
+
+    {
+      "key": "ÇantaÜrünKartı",
+      "webType": "xpath",
+      "webValue": "//a[@data-testid='suggestion-item' and contains(.,'penti çanta')]"
+
+
+    },
+    {
+      "key": "searchBoxDiv",
+      "webType": "xpath",
+      "webValue": "//input[@data-testid='suggestion']/parent::div"
+    },
+    {
+      "key": "searchBox",
+      "webType": "xpath",
+      "webValue": "//input[@data-testid='suggestion']"
+    },
+
+    {
+      "key": "canta_pictures",
+      "webType": "xpath",
+      "webValue": "//span[contains(text(),'Marget')]/ancestor::a\n"
+    },
+
+
+    {
+      "key": "PopupAnladim",
+      "webType": "xpath",
+      "webValue": "//button[text()='Anladım']"
+    },
+
+
+    {
+      "key": "SepeteEkle",
+      "webType": "xpath",
+      "webValue": "//span[@class='add-to-cart-button-text']"
+    },
+
+    {
+      "key": "Sepetegit",
+      "webType": "xpath",
+      "webValue": "//a[@class='link account-basket']"
+    },
+
+
+    {
+      "key": "SepetUrunAdi",
+      "webType": "xpath",
+      "webValue": "//span[contains(text(),'Marget')]/ancestor::a\n"
+    },
+    {
+      "key": "DeleteButton",
+      "webType": "xpath",
+      "webValue": "//button[@class='checkout-saving-remove-button']"
+    },
+
+    {
+      "key": "SepetUrunAdi",
+      "webType": "xpath",
+      "webValue": "//a[@class='pb-basket-item-details-info']//p"
+    },
+
+
+    {
+      "key": "SepetBosMesaji",
+      "webType": "xpath",
+      "webValue": "//div[@class='pb-basket-item checkout-saving-enabled']"
+    }
+
+
+  ]
+}

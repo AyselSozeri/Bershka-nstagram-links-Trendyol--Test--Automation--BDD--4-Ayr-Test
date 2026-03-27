@@ -1,0 +1,42 @@
+{
+  "testData": [
+    {
+      "key": "kadınKabulEt",
+      "webType": "xpath",
+      "webValue": "//a[@href=\"/tr/h-woman.html\" and contains(@class,\"gender-selector__image-button\")]"
+    },
+
+    {
+      "key": "carpi",
+      "webType": "xpath",
+      "webValue": "//button[@aria-label='Kapat' and contains(@class,'news-view__close')]"
+    },
+    {
+      "key": "KabulEt",
+      "webType": "xpath",
+      "webValue": "//button[@id='onetrust-accept-btn-handler']"
+    },
+
+    {
+      "key": "loginHeaderButton",
+      "webType": "xpath",
+      "webValue": "//a[@href='/tr/logon.html?showRegister=true']"
+    },
+
+    {
+      "key": "emailInput",
+      "webType": "xpath",
+      "webValue": "//input[@type='email' and @name='email']"
+    },
+    {
+      "key": "passwordInput",
+      "webType": "xpath",
+      "webValue": "//input[@type='password' and @name='password']"
+    },
+    {
+      "key": "loginSubmitButton",
+      "webType": "xpath",
+      "webValue": "//button[@type='submit' and contains(@class, 'login-form__button')]"
+    }
+  ]
+}

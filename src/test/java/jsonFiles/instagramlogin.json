@@ -1,0 +1,15 @@
+{
+  "testData": [
+    {
+      "key": "ad_kısmınatıkla",
+      "webType": "xpath",
+      "webValue": "//form[@id='loginForm']//input[@name='username']"
+    },
+    {
+      "key": "password",
+      "webType": "xpath",
+      "webValue": "//form[@id='loginForm']//input[@name='password']"
+    }
+
+  ]
+}
